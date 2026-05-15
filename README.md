@@ -1,0 +1,1 @@
+Project README and monetization guide for tomodachi.pw / tomodachi.brave
